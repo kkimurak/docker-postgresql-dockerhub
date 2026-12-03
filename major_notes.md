@@ -36,7 +36,7 @@
     Now `DB_NAME` and `DB_EXTENSION` are not splitted whitespace or something unintendently but only by comma. User can include options such as `CASCADE` to `DB_EXTENSION`.
   - Add parameter `DB_USER_IS_DB_OWNER` (boolean) ([kkimurak/docker-postgresql#10](https://github.com/kkimurak/docker-postgresql/pull/10))  
     `DB_USER` can be an owner of database listed in `DB_NAME` by setting `DB_USER_IS_DB_OWNER` to true.
-- 2025-05-18: Illegular push 15, 16 and 17 to support sameersbn/gitlab:18
+- 2025-05-18: Irregular push 15, 16 and 17 to support sameersbn/gitlab:18
   - Now the DB_USER have ALL grant to public schema in database DB_NAME.  
     See [kkimurak/docker-postgresql#1](https://github.com/kkimurak/docker-postgresql/pull/1), [kkimurak/docker-postgresql#5](https://github.com/kkimurak/docker-postgresql/pull/5) and [sameersbn/docker-gitlab#3107](https://github.com/sameersbn/docker-gitlab/pull/3107)
 - 2025-05-01: First regular push, 13, 14, 15, 16 and 17  
