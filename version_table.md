@@ -11,6 +11,11 @@ For example, There are `:18`, `:18.1`, `:18.1-1` (mutable - overwritten if newer
 
 You can check Dockerfile by clicking each major versions. There are most recent 2 month releases on dockerhub description. You can see full version table on [github](https://github.com/kkimurak/docker-postgresql-dockerhub/blob/main/version_table.md).
 
+EOL images and its last image tag date:
+
+- 13: `:13-20251120` based on ubuntu:noble-20251013, version is `13.23-1.pgdg24.04+1`
+- 14: `:14-20261119` based on ubuntu:noble-20261110, version is `14.25-1.pgdg24.04+1`
+
 | tag date | base image | [19](https://github.com/kkimurak/docker-postgresql/blob/19-build/Dockerfile) | [18](https://github.com/kkimurak/docker-postgresql/blob/18-build/Dockerfile) | [17](https://github.com/kkimurak/docker-postgresql/blob/15-build/Dockerfile) | [16](https://github.com/kkimurak/docker-postgresql/blob/16-build/Dockerfile) | [15](https://github.com/kkimurak/docker-postgresql/blob/17-build/Dockerfile) | [14](https://github.com/kkimurak/docker-postgresql/blob/18-build/Dockerfile) | [13](https://github.com/kkimurak/docker-postgresql/blob/13-build/Dockerfile) |
 | - | - | - | - | - | - | - | - | - |
 | 20261203 | ubuntu:noble-20261120.1 | 19.0-2.pgdg24.04+1 | 18.7-1.pgdg24.04+5 | 17.12-1.pgdg24.04+1 | 16.16-1.pgdg24.04+1 | 15.20-1.pgdg24.04+1 | N/A | N/A |
