@@ -1,6 +1,7 @@
 ## version table
 
 There are following variations for image tag:
+
 - `{MAJOR}-{date_YYYYMMDD}`
 - `{MAJOR}`
 - `{MAJOR}.{MINOR}`
