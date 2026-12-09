@@ -1,5 +1,8 @@
 ## delay notice
 
+- 2026-11-19: (planned) 3~4 hours later than usual for business trip
+  - update 2026-11-19 21:36:02 (JST) : Delaying as upstream issue. See [incident report on canonical](https://status.canonical.com/#/incident/KNms6QK9ewuzz-7xUsPsNylV20jEt5kyKsd8A-3ptQGEm2xHI7IDDEdH61BikgjO2evc76AZbDakMz9H3u34Xw%3D%3D)
+  - actual: 3 hours later than usual (21:45 +0900)
 - 2026-10-23: 1 day later than usual. Scheduled build on my local env got stucked yesterday. I was busy for review/followup patch releases of GitLab, PHP and so on - leaving me no time to address the broken build tasks. Sorry for delay.
 - 2026-10-07: (planned) 3~4 hours later than usual for business trip
   - actual: no delay (18:33 +0900)
