@@ -1,5 +1,20 @@
 ## major notes
 
+- 2026-12-17: Today's first build set are overwritten as fix for high severity vulnerability [CVE-2026-150246](https://scout.docker.com/vulnerabilities/id/CVE-2026-150246) not installed (fixed version of shadow 1:4.13+dfsg1-4ubuntu3.4, installed `1:4.13+dfsg1-4ubuntu3.2`).  
+  Use date-tagged image `:{major}-20261217.1`, re-pull your version-tagged image or specify image hash if needed.  
+  Here are image hashes for old images (with tag `{major}-20261217`):
+  - 19-20261217, sha256:7ef0c9acf6abfdcc4e09aec92c450272d7610e2395264cd691357a01bcda5920
+  - 18-20261217, sha256:186b071daff67f236c9d022dc3b20874bec5ca72b766bdd810c7a598b2c8f2c5
+  - 17-20261217, sha256:1592f3658429547db37ea74d72719876dd435f94cde549ef2c42567a09fa3d2c
+  - 16-20261217, sha256:cfa953ca66bcc2c04b5d91d523b29ad0876b4304aac7b9c41140fac58b2481a8
+  - 15-20261217, sha256:bbf67fb9a5b9f8859a579c4090d1089d0aaac6734d814c0c377913734773bdd5
+
+  And here are image hashes for updated images (with tag `{major}-20261217.1`):
+  - 19-20261217.1, sha256:a8ec92050aff19d3098eaba99a6a3d5370ef97dba6f87b2fa780a3e5765b2ac9
+  - 18-20261217.1, sha256:f16f7d6c701a9990350281ad69dff35d77e64cf7fc21c83628d13c5f48c52b84
+  - 17-20261217.1, sha256:11142508ea2d6a80a4f5e9032d33402d5a6977e743e70be5d644b3c55e52730b
+  - 16-20261217.1, sha256:dd477bdb06578db273a74aef01620533c8c9dac7596615db726bd96c67dac6ae
+  - 15-20261217.1, sha256:dbccb3fe84498e2b3cb64dda7d6fe077e11b7b9fa676a0339585a92511bc583a
 - 2026-10-29: Preparing to update the vesion table to contain full version like `18.6-1.pgdg24.04+2` instead of `18.6-1`. pulling all images...
 - 2026-08-17: 18.6, 17.11, 16.15, 15.19 and 14.24 will be released on next regular release (planned: 2026-08-20).  
   Note that 18.5 is not shipped due to regression on upstream. See [release news](https://www.postgresql.org/about/news/postgresql-186-1711-1615-1519-1424-and-19-beta-3-released-3365/)
