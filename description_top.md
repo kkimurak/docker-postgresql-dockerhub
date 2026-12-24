@@ -10,7 +10,8 @@ Feel free to submit feedback to [github issue](https://github.com/kkimurak/docke
 Repository: [kkimurak/docker-postgresql on GitHub](https://github.com/kkimurak/docker-postgresql)  
 (forked from [sameersbn/docker-postgresql](https://github.com/sameersbn/docker-postgresql))
 
-Build / push around 17:30 ~ 19:00 on every Thursday (JST: UTC+0900)
+Build / push around 17:30 ~ 19:00 on every Friday (JST: UTC+0900).  
+Build schedule has been changed from Thursday (build 20250501 - 20261224) to Friday (build 20270101 - now)
 
 Initially, I created merge requests to merge changes into each major version branch, but this became tedious.  
 So I created a build script that [automatically merges develop branch](https://github.com/kkimurak/docker-postgresql/blob/4dee11a33eba51f39b5243caa149fbc6d4a2a04c/build-multiple.sh#L8-L9) before building each version. Unless explicitly stated otherwise, changes made to develop are automatically applied to each image.
