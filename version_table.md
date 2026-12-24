@@ -18,6 +18,7 @@ EOL images and its last image tag date:
 
 | tag date | base image | [19](https://github.com/kkimurak/docker-postgresql/blob/19-build/Dockerfile) | [18](https://github.com/kkimurak/docker-postgresql/blob/18-build/Dockerfile) | [17](https://github.com/kkimurak/docker-postgresql/blob/15-build/Dockerfile) | [16](https://github.com/kkimurak/docker-postgresql/blob/16-build/Dockerfile) | [15](https://github.com/kkimurak/docker-postgresql/blob/17-build/Dockerfile) | [14](https://github.com/kkimurak/docker-postgresql/blob/18-build/Dockerfile) | [13](https://github.com/kkimurak/docker-postgresql/blob/13-build/Dockerfile) |
 | - | - | - | - | - | - | - | - | - |
+| 20261224 | ubuntu:noble-20261214 | 19.0-2.pgdg24.04+1 | 18.7-1.pgdg24.04+5 | 17.12-1.pgdg24.04+1 | 16.16-1.pgdg24.04+1 | 15.20-1.pgdg24.04+1 | N/A | N/A |
 | 20261217.1 | ubuntu:noble-20261214 | 19.0-2.pgdg24.04+1 | 18.7-1.pgdg24.04+5 | 17.12-1.pgdg24.04+1 | 16.16-1.pgdg24.04+1 | 15.20-1.pgdg24.04+1 | N/A | N/A |
 | 20261217 | ubuntu:noble-20261214 | 19.0-2.pgdg24.04+1 | 18.7-1.pgdg24.04+5 | 17.12-1.pgdg24.04+1 | 16.16-1.pgdg24.04+1 | 15.20-1.pgdg24.04+1 | N/A | N/A |
 | 20261210 | ubuntu:noble-20261120.1 | 19.0-2.pgdg24.04+1 | 18.7-1.pgdg24.04+5 | 17.12-1.pgdg24.04+1 | 16.16-1.pgdg24.04+1 | 15.20-1.pgdg24.04+1 | N/A | N/A |
